@@ -38,17 +38,6 @@ Sou Assistente de TI no setor automotivo e estudante de Análise e Desenvolvimen
 - **Decisões documentadas:** explico os trade-offs antes de mudar uma escolha técnica.
 - **Dados em primeiro lugar:** em produção, prefiro backup e plano de recuperação antes de qualquer mudança arriscada.
 
-## 💼 Entrega em produção
-
-### Plataforma de relatórios Power BI Embedded
-
-Plataforma interna que centraliza o acesso aos relatórios corporativos e substituiu uma solução anterior com limitações de adoção e gestão. Idealizei, propus e implementei.
-
-- Login com Microsoft Entra ID, perfis de administrador e usuário e permissões individuais por relatório.
-- Integração com a Power BI REST API, acompanhamento de refresh e agendamento de atualizações.
-- Stack: NestJS, Next.js, PostgreSQL, Docker e Nginx.
-- Comparei opções de licenciamento e capacidade (Premium Per User, Fabric F2 e Azure Embedded A1) considerando custo e horário de operação.
-
 ## 📌 Projeto pessoal em destaque
 
 ### [Stackmap](https://github.com/vinicius-virtuoso/stackmap) · [ver no ar](https://stackmap-rouge.vercel.app)
