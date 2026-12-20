@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://viniciusvirtuoso.vercel.app">Portfólio</a> ·
+  <a href="https://viniciusvirtuoso.com">Portfólio</a> ·
   <a href="https://www.linkedin.com/in/vinicius-virtuoso/">LinkedIn</a>
 </p>
 
@@ -40,11 +40,11 @@ Sou Assistente de TI no setor automotivo e estudante de Análise e Desenvolvimen
 
 ## 📌 Projeto pessoal em destaque
 
-### [Stackmap](https://github.com/vinicius-virtuoso/stackmap) · [ver no ar](https://stackmap-rouge.vercel.app)
+### [Stackmap](https://github.com/vinicius-virtuoso/stackmap) · [ver no ar](https://stackmap.viniciusvirtuoso.com)
 
 Cada pessoa monta o próprio perfil técnico, escolhe tecnologias de um catálogo, define nível e experiência e publica tudo num endereço público (`/u/seu-nome`).
 
-<a href="https://stackmap-rouge.vercel.app">
+<a href="https://stackmap.viniciusvirtuoso.com">
   <img width="720" alt="Demonstração do Stackmap" src="https://raw.githubusercontent.com/vinicius-virtuoso/stackmap/main/docs/demo.gif" />
 </a>
 
