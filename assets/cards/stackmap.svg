@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="Stackmap: Perfil técnico público: cada tecnologia vira um chip com nível e anos de experiência.">
+<title>Stackmap</title>
+<rect x="0.5" y="0.5" width="399" height="189" rx="12" fill="#17181b" stroke="#31343a"/>
+<rect x="20" y="0" width="48" height="3" fill="#5eff9c"/>
+<text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5eff9c">// no ar</text>
+<text x="380" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#9aa0a8">estudo de caso →</text>
+<text x="20" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#e8eaed">Stackmap</text>
+<text x="20" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#9aa0a8">Perfil técnico público: cada tecnologia vira um</text>
+<text x="20" y="116" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#9aa0a8">chip com nível e anos de experiência.</text>
+<rect x="20" y="144" width="82" height="24" rx="5" fill="#25272c"/>
+<text x="61.0" y="160" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9ced4">Next.js 16</text>
+<rect x="108" y="144" width="56" height="24" rx="5" fill="#25272c"/>
+<text x="136.0" y="160" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9ced4">NestJS</text>
+<rect x="170" y="144" width="89" height="24" rx="5" fill="#25272c"/>
+<text x="214.5" y="160" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9ced4">Drizzle ORM</text>
+<rect x="265" y="144" width="82" height="24" rx="5" fill="#25272c"/>
+<text x="306.0" y="160" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9ced4">PostgreSQL</text>
+</svg>

@@ -43,30 +43,18 @@ Sou Assistente de TI no setor automotivo e estudante de Análise e Desenvolvimen
 - **Decisões documentadas:** explico os trade-offs antes de mudar uma escolha técnica.
 - **Dados em primeiro lugar:** em produção, prefiro backup e plano de recuperação antes de qualquer mudança arriscada.
 
-## 📌 Projetos pessoais em destaque
+## 📌 Projetos pessoais
 
-### [Lumen](https://github.com/vinicius-virtuoso/Lumen) · [ver no ar](https://lumen.viniciusvirtuoso.com)
+<p align="center">
+  <a href="https://viniciusvirtuoso.com/projetos/lumen"><img src="assets/cards/lumen.svg" width="48%" alt="Lumen: portal onde gestores decidem quem vê cada relatório e acompanham as atualizações" /></a>
+  <a href="https://viniciusvirtuoso.com/projetos/stackmap"><img src="assets/cards/stackmap.svg" width="48%" alt="Stackmap: perfil técnico público, com cada tecnologia como um chip com nível e experiência" /></a>
+  <a href="https://github.com/vinicius-virtuoso/Portfolio"><img src="assets/cards/portfolio.svg" width="48%" alt="Este portfólio: hero de circuito animado, estudos de caso em MDX e conteúdo validado no build" /></a>
+  <a href="https://viniciusvirtuoso.com/projetos/synapse"><img src="assets/cards/synapse.svg" width="48%" alt="Synapse: plataforma multi-tenant de projetos, em construção, com código privado" /></a>
+</p>
 
-Portal onde administradores e gestores decidem quem vê cada relatório e acompanham as atualizações dos dados. A demonstração usa dados sintéticos.
-
-- **Acesso:** três papéis e permissão por grupo e individual, com auditoria de quem mudou o quê.
-- **Sessão:** token de acesso de 15 minutos e renovação rotativa; reusar um token já girado revoga a sessão inteira.
-- **Arquitetura:** monorepo (pnpm + Turborepo), Next.js 16 como BFF, API NestJS 11 e PostgreSQL 16.
-- **Qualidade:** testes de integração com PostgreSQL real e CI que também sobe a API compilada.
-- **Deploy:** Vercel, Render e Neon.
-
-### [Stackmap](https://github.com/vinicius-virtuoso/stackmap) · [ver no ar](https://stackmap.viniciusvirtuoso.com)
-
-Cada pessoa monta o próprio perfil técnico, escolhe tecnologias de um catálogo, define nível e experiência e publica tudo num endereço público (`/u/seu-nome`).
-
-- **Arquitetura:** monorepo (pnpm + Turborepo) com front Next.js 16 e API NestJS separados, PostgreSQL com Drizzle e schemas zod compartilhados.
-- **Segurança:** senhas com Argon2, cookies httpOnly, refresh token rotativo, rate limit e validação de toda entrada.
-- **Qualidade:** testes de integração com PostgreSQL real e CI no GitHub Actions (typecheck, lint, testes e build).
-- **Deploy:** Vercel, Render e Neon.
-
-### Em andamento: Synapse
-
-Plataforma multi-tenant de gerenciamento de projetos, começando pelo serviço de identidade (NestJS, Drizzle, Redis e BullMQ, com outbox transacional para o envio de e-mails). O código ainda é privado.
+<p align="center">
+  <sub>Cada card abre o estudo de caso no portfólio, com demonstração e código. Veja todos em <a href="https://viniciusvirtuoso.com/#projetos">viniciusvirtuoso.com</a>.</sub>
+</p>
 
 ## 📈 Contribuições
 
