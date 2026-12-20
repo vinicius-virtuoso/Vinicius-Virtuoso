@@ -49,10 +49,6 @@ Sou Assistente de TI no setor automotivo e estudante de Análise e Desenvolvimen
 
 Portal onde administradores e gestores decidem quem vê cada relatório e acompanham as atualizações dos dados. A demonstração usa dados sintéticos.
 
-<a href="https://lumen.viniciusvirtuoso.com">
-  <img width="720" alt="Lumen: relatório com indicador e gráficos" src="https://raw.githubusercontent.com/vinicius-virtuoso/Lumen/main/docs/screenshots/relatorio.jpg" />
-</a>
-
 - **Acesso:** três papéis e permissão por grupo e individual, com auditoria de quem mudou o quê.
 - **Sessão:** token de acesso de 15 minutos e renovação rotativa; reusar um token já girado revoga a sessão inteira.
 - **Arquitetura:** monorepo (pnpm + Turborepo), Next.js 16 como BFF, API NestJS 11 e PostgreSQL 16.
@@ -62,10 +58,6 @@ Portal onde administradores e gestores decidem quem vê cada relatório e acompa
 ### [Stackmap](https://github.com/vinicius-virtuoso/stackmap) · [ver no ar](https://stackmap.viniciusvirtuoso.com)
 
 Cada pessoa monta o próprio perfil técnico, escolhe tecnologias de um catálogo, define nível e experiência e publica tudo num endereço público (`/u/seu-nome`).
-
-<a href="https://stackmap.viniciusvirtuoso.com">
-  <img width="720" alt="Demonstração do Stackmap" src="https://raw.githubusercontent.com/vinicius-virtuoso/stackmap/main/docs/demo.gif" />
-</a>
 
 - **Arquitetura:** monorepo (pnpm + Turborepo) com front Next.js 16 e API NestJS separados, PostgreSQL com Drizzle e schemas zod compartilhados.
 - **Segurança:** senhas com Argon2, cookies httpOnly, refresh token rotativo, rate limit e validação de toda entrada.
