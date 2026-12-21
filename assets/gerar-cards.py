@@ -11,15 +11,15 @@ CARDS = [
     ("lumen", "Lumen", "no ar", "estudo de caso →",
      ["Portal onde gestores decidem quem vê cada", "relatório e acompanham as atualizações."],
      ["Next.js 16", "NestJS 11", "PostgreSQL", "TypeScript"]),
+    ("tombo", "Tombo", "no ar", "estudo de caso →",
+     ["Biblioteca escolar com fila de reserva: app de", "aluno e bibliotecária, API e documentação."],
+     ["NestJS 11", "Next.js 16", "PostgreSQL", "BullMQ"]),
     ("stackmap", "Stackmap", "no ar", "estudo de caso →",
      ["Perfil técnico público: cada tecnologia vira um", "chip com nível e anos de experiência."],
      ["Next.js 16", "NestJS", "Drizzle ORM", "PostgreSQL"]),
     ("portfolio", "Este portfólio", "no ar", "ver código →",
      ["Hero de circuito animado, estudos de caso em", "MDX e conteúdo validado no build."],
      ["Next.js 16", "Tailwind v4", "MDX", "TypeScript"]),
-    ("synapse", "Synapse", "em construção", "estudo de caso →",
-     ["Plataforma multi-tenant de projetos, começando", "pelo serviço de identidade. Código privado."],
-     ["NestJS", "Drizzle", "Redis", "BullMQ"]),
 ]
 
 def svg(titulo, status, destino, linhas, chips):

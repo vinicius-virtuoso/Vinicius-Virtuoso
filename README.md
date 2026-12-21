@@ -47,13 +47,13 @@ Sou Assistente de TI no setor automotivo e estudante de Análise e Desenvolvimen
 
 <p align="center">
   <a href="https://viniciusvirtuoso.com/projetos/lumen"><img src="assets/cards/lumen.svg" width="48%" alt="Lumen: portal onde gestores decidem quem vê cada relatório e acompanham as atualizações" /></a>
+  <a href="https://viniciusvirtuoso.com/projetos/tombo"><img src="assets/cards/tombo.svg" width="48%" alt="Tombo: biblioteca escolar com fila de reserva, app, API e documentação própria" /></a>
   <a href="https://viniciusvirtuoso.com/projetos/stackmap"><img src="assets/cards/stackmap.svg" width="48%" alt="Stackmap: perfil técnico público, com cada tecnologia como um chip com nível e experiência" /></a>
   <a href="https://github.com/vinicius-virtuoso/Portfolio"><img src="assets/cards/portfolio.svg" width="48%" alt="Este portfólio: hero de circuito animado, estudos de caso em MDX e conteúdo validado no build" /></a>
-  <a href="https://viniciusvirtuoso.com/projetos/synapse"><img src="assets/cards/synapse.svg" width="48%" alt="Synapse: plataforma multi-tenant de projetos, em construção, com código privado" /></a>
 </p>
 
 <p align="center">
-  <sub>Cada card abre o estudo de caso no portfólio, com demonstração e código. Veja todos em <a href="https://viniciusvirtuoso.com/#projetos">viniciusvirtuoso.com</a>.</sub>
+  <sub>Cada card abre o estudo de caso no portfólio, com demonstração e código. Veja todos em <a href="https://viniciusvirtuoso.com/projetos">viniciusvirtuoso.com</a>.</sub>
 </p>
 
 ## 📈 Contribuições
